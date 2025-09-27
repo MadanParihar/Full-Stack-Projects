@@ -1,0 +1,86 @@
+GET http://localhost:3000/blogs HTTP/1.1
+
+###
+
+POST http://localhost:3000/blogs HTTP/1.1
+Content-Type: application/json
+
+{
+  "title":"My Third Blog Post",
+  "content": "This is the content of my Third blog Post",
+  "category": "General",
+  "createdBy": "Jay"
+}
+
+###
+
+GET http://localhost:3000/blogs/68ad3f7ae16257348c95794c HTTP/1.1
+
+###
+
+
+DELETE http://localhost:3000/blogs/68ad3f49e16257348c957947 HTTP/1.1
+
+###
+
+
+PUT http://localhost:3000/blogs/68ad3f7ae16257348c95794c HTTP/1.1
+Content-Type: application/json
+
+{
+  "content": "Updated Content By Madii",
+  "category":"Madii"
+}
+
+###
+
+GET http://localhost:3000/billings HTTP/1.1
+
+###
+
+POST http://localhost:3000/billings HTTP/1.1
+Content-Type: application/json
+
+{
+  "name":"Pizza",
+  "price": 500
+}
+
+###
+
+
+DELETE http://localhost:3000/billings/68cffac0b99777f2f7e256af HTTP/1.1
+
+###
+
+
+GET http://localhost:3000/shopping HTTP/1.1
+
+###
+
+POST http://localhost:3000/shopping HTTP/1.1
+Content-Type: application/json
+
+{
+  "title":"A.C",
+  "description":"New Air Conditioning with instant cooling and low price",
+  "price":15000,
+  "image":"e:/images/image"  
+}
+
+###
+
+GET http://localhost:3000/users HTTP/1.1
+
+###
+
+POST http://localhost:3000/users HTTP/1.1
+Content-Type: application/json
+
+{
+  "name":"hitesh",
+  "email":"hitesh@gmail.com",
+  "age":"21"
+}
+
+###

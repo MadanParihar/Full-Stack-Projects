@@ -1,0 +1,24 @@
+{
+"name":"client",
+"private":true,
+"version":"0.0.0",
+"type":"module",
+"dependencies":{
+    "@reduxjs/toolkit":"^2.8.2",
+    "@tanstack/react-query":"^5.8.5",
+    "axios":"^1.4.0",
+    "bootstrap":"^5.3.7",
+    "react":"^19.1.1",
+    "classnames":"^2.5.1",
+    "date-fns":"^2.31.3",
+    "formik":"^2.4.9",
+    "lodash":"^4.17.21",
+    "react-dom":"^19.1.1",
+    "react-icons":"^5.5.0",
+    "react-redux":"^9.2.0",
+    "react-router-dom":"^7.8.2",
+    "react-toastify":"^11.0.15",
+    "styled-components":"^6.1.19",
+    "yup":"^1.7.8"
+}
+}
